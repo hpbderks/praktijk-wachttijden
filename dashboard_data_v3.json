@@ -42,9 +42,9 @@
     "bron": "https://www.willemienjobsen.nl/praktische-informatie",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-21",
+    "bron_laatste_poging": "2026-12-21",
+    "bron_fout": null
   },
   {
     "row_id": "2",
@@ -61,17 +61,17 @@
       "stress_en_burnout",
       "trauma"
     ],
-    "status": "bekend",
-    "weken_sort": 6,
-    "aanmeld_weken": "4",
-    "behandel_weken": "3",
-    "wachttijd": "6 weken aanmeldwachttijd (intake); 3 weken behandelwachttijd; gelijk voor alle zorgverzekeraars (Den Bosch vestiging, gecontroleerd 30-11-2026)",
+    "status": "aanmeldstop",
+    "weken_sort": null,
+    "aanmeld_weken": null,
+    "behandel_weken": null,
+    "wachttijd": "Aanmeldpauze voor intake en behandeling, naar verwachting tot februari (Den Bosch vestiging, gecontroleerd 28-12-2026)",
     "bron": "https://hsk.nl/wachttijden/",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_fout": "",
-    "bron_laatste_poging": "2026-11-30"
+    "laatst_gecontroleerd": "2026-12-28",
+    "bron_fout": null,
+    "bron_laatste_poging": "2026-12-28"
   },
   {
     "row_id": "3",
@@ -92,13 +92,13 @@
     "weken_sort": 30,
     "aanmeld_weken": "30-34",
     "behandel_weken": null,
-    "wachttijd": "Aanmeldwachttijd locatie Oss (bijgewerkt 26-11-2026):\n• Achmea / VGZ: 30 weken\n• CZ: 34 weken\n\nGB-GGZ enkelvoudige problematiek.",
+    "wachttijd": "Aanmeldwachttijd locatie Oss (bijgewerkt 28-12-2026):\n• Achmea / VGZ: 30 weken\n• CZ en overigen: 34 weken\n\nGB-GGZ enkelvoudige problematiek.",
     "bron": "https://lambertushof.nl/wachttijden/",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-28",
+    "bron_laatste_poging": "2026-12-28",
+    "bron_fout": null
   },
   {
     "row_id": "4",
@@ -142,16 +142,16 @@
       "trauma"
     ],
     "status": "bekend",
-    "weken_sort": 35,
+    "weken_sort": 30,
     "aanmeld_weken": "35",
     "behandel_weken": null,
-    "wachttijd": "Aanmeldwachttijd Den Bosch: 35 weken (alle stoornissen, volwassenen). Bijgewerkt 01-07-2026",
+    "wachttijd": "Aanmeldwachttijd Den Bosch (volwassenen, depressie): 30 weken; behandelwachttijd 10 weken. Aanmeldstop voor VGZ-verzekerden. Laatst bijgewerkt 21 december 2026 (filter op pagina, handmatig geselecteerd).",
     "bron": "https://www.max-ernst.nl/over-max-ernst-ggz/wachttijden/",
     "doelgroep": null,
-    "bron_status": "geen_wachttijd_op_pagina",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": "JS-pagina: tabel met wachttijden per vestiging niet in opgehaalde tekst; alleen treeknorm en algemene uitleg zichtbaar."
+    "bron_status": "ok",
+    "laatst_gecontroleerd": "2026-12-21",
+    "bron_laatste_poging": "2026-12-21",
+    "bron_fout": null
   },
   {
     "row_id": "6",
@@ -175,9 +175,9 @@
     "bron": "https://www.praktijkhaga-dijkstra.nl/contact/wachttijden",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-21",
+    "bron_laatste_poging": "2026-12-21",
+    "bron_fout": null
   },
   {
     "row_id": "7",
@@ -194,16 +194,16 @@
       "trauma"
     ],
     "status": "bekend",
-    "weken_sort": 6,
+    "weken_sort": 16,
     "aanmeld_weken": "20",
     "behandel_weken": null,
-    "wachttijd": "Ca. 6 weken voor intake (Den Bosch); geen wachttijd tussen intake en vervolggesprekken; bijgewerkt op 2 november 2026",
+    "wachttijd": "Ca. 16 weken voor intake (Den Bosch); voor verzekerden Zilveren Kruis ca. 8 weken extra; bijgewerkt op 21 december 2026",
     "bron": "https://www.edb-online.nl/praktijkinfo/wachttijd/",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-21",
+    "bron_laatste_poging": "2026-12-21",
+    "bron_fout": null
   },
   {
     "row_id": "8",
@@ -225,13 +225,13 @@
     "weken_sort": 13,
     "aanmeld_weken": null,
     "behandel_weken": null,
-    "wachttijd": "Aanmeldwachttijd volwassenen: +/- 3 maanden. Kind & Jeugd: 4 weken. (± 3 maanden ≈ 13 weken)",
+    "wachttijd": "Aanmeldwachttijd volwassenen: +/- 3 maanden. Kind & Jeugd: 2-10 weken. (± 3 maanden ≈ 13 weken; pagina bijgewerkt 10-12-2026)",
     "bron": "https://talkpsychologenpraktijk.nl/wachttijden/",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-21",
+    "bron_laatste_poging": "2026-12-21",
+    "bron_fout": null
   },
   {
     "row_id": "9",
@@ -249,16 +249,16 @@
       "trauma"
     ],
     "status": "bekend",
-    "weken_sort": 6,
+    "weken_sort": 10,
     "aanmeld_weken": "10",
     "behandel_weken": null,
-    "wachttijd": "Actuele wachttijden: Volwassenen: 6 weken; Kind & Jeugd: 6 weken; ADHD diagnostiek volwassenen: 12 weken. (Geen datum van bijwerking op pagina.)",
+    "wachttijd": "Actuele wachttijden: Volwassenen: 10 weken; Kind & Jeugd: 6 weken; ADHD diagnostiek volwassenen: 10 weken. Behandeling volgt meteen na intake. (gecontroleerd 21-12-2026)",
     "bron": "https://ypse.nl/",
     "doelgroep": "jeugd",
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-21",
+    "bron_laatste_poging": "2026-12-21",
+    "bron_fout": null
   },
   {
     "row_id": "10",
@@ -274,17 +274,17 @@
       "angst_en_stemming",
       "trauma"
     ],
-    "status": "aanmeldstop",
-    "weken_sort": null,
+    "status": "bekend",
+    "weken_sort": 14,
     "aanmeld_weken": null,
     "behandel_weken": null,
-    "wachttijd": "Clientenstop intake (locatie Rosmalen, volwassenen); wachttijd behandeling: geen. Vanwege drukte extra wachttijd na intake voor diagnostiek.",
+    "wachttijd": "Wachttijd intake: 14 weken (locatie Rosmalen, volwassenen); wachttijd behandeling: geen. Vanwege drukte extra wachttijd na intake voor diagnostiek. (Pagina zonder datum, gecontroleerd 28-12-2026)",
     "bron": "https://mentaalbeter.nl/praktijken/rosmalen/",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-28",
+    "bron_laatste_poging": "2026-12-28",
+    "bron_fout": null
   },
   {
     "row_id": "11",
@@ -308,9 +308,9 @@
     "bron": "https://psychologenpraktijkvught.nl/PPV/index.php",
     "doelgroep": null,
     "bron_status": "geen_wachttijd_op_pagina",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": "JS-pagina: wachttijdtabel wordt via script gevuld; cellen Schmeitz en Sikkema leeg, bij Anja Laan alleen code-fragment wachttijd(\"14\") zonder eenheid. Aanmeldstop niet bevestigd maar ook niet weerlegd; bij twijfel geen wijziging."
+    "laatst_gecontroleerd": "2026-12-28",
+    "bron_laatste_poging": "2026-12-28",
+    "bron_fout": "Wachttijdvelden leeg/onduidelijk; bij Laan staat ruwe code wachttijd(\"14\")"
   },
   {
     "row_id": "12",
@@ -326,17 +326,17 @@
       "angst_en_stemming",
       "trauma"
     ],
-    "status": "aanmeldstop",
+    "status": "onbekend",
     "weken_sort": null,
     "aanmeld_weken": null,
     "behandel_weken": null,
-    "wachttijd": "Aanmeldstop per 1 mei 2026; geen wachttijd in weken vermeld",
+    "wachttijd": "Aanmelden weer mogelijk sinds 12 november 2026 (eerdere aanmeldstop opgeheven); er worden nu afspraken gemaakt om in januari en februari 2027 met de behandeling te starten. Wachttijd niet afhankelijk van zorgverzekeraar (gecontroleerd 21-12-2026)",
     "bron": "https://www.vermeerenpsychologie.nl/wachttijd",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-21",
+    "bron_laatste_poging": "2026-12-21",
+    "bron_fout": null
   },
   {
     "row_id": "13",
@@ -360,9 +360,9 @@
     "bron": "https://www.psychologenpraktijkrosmalen.nl",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-21",
+    "bron_laatste_poging": "2026-12-21",
+    "bron_fout": null
   },
   {
     "row_id": "14",
@@ -387,9 +387,9 @@
     "bron": "https://ppquanta.nl/",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-21",
+    "bron_laatste_poging": "2026-12-21",
+    "bron_fout": null
   },
   {
     "row_id": "15",
@@ -413,9 +413,9 @@
     "bron": "https://martine-van-iersel.webnode.nl/",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-21",
+    "bron_laatste_poging": "2026-12-21",
+    "bron_fout": null
   },
   {
     "row_id": "16",
@@ -439,9 +439,9 @@
     "bron": "https://www.vanrooijpsychologie.nl/basis-ggz",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-21",
+    "bron_laatste_poging": "2026-12-21",
+    "bron_fout": null
   },
   {
     "row_id": "17",
@@ -466,9 +466,9 @@
     "bron": "https://www.smulderspsychologie.nl/wachttijden",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-21",
+    "bron_laatste_poging": "2026-12-21",
+    "bron_fout": null
   },
   {
     "row_id": "18",
@@ -488,13 +488,13 @@
     "weken_sort": null,
     "aanmeld_weken": null,
     "behandel_weken": null,
-    "wachttijd": "Aanmeldstop vanwege opgelopen wachttijd (website, geen datum).",
+    "wachttijd": "Aanmeldstop vanwege opgelopen wachttijd (website, laatst bijgewerkt 21-09-2026).",
     "bron": "https://www.psychologenpraktijkbroeren.nl",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-28",
+    "bron_laatste_poging": "2026-12-28",
+    "bron_fout": null
   },
   {
     "row_id": "19",
@@ -511,16 +511,16 @@
       "trauma"
     ],
     "status": "bekend",
-    "weken_sort": 6,
-    "aanmeld_weken": "3",
+    "weken_sort": 8,
+    "aanmeld_weken": null,
     "behandel_weken": null,
-    "wachttijd": "Locatie 's-Hertogenbosch: 6 weken; Locatie Eindhoven: 4 weken (pagina zonder datum)",
+    "wachttijd": "Locatie 's-Hertogenbosch: 8 weken; Locatie Eindhoven: 4 weken (pagina zonder datum, gecontroleerd 28-12-2026)",
     "bron": "https://www.an-nisa.nl",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-28",
+    "bron_laatste_poging": "2026-12-28",
+    "bron_fout": null
   },
   {
     "row_id": "20",
@@ -544,9 +544,9 @@
     "bron": "https://praktijkdepastorie.nl/de-praktijk/wachttijd",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-28",
+    "bron_laatste_poging": "2026-12-28",
+    "bron_fout": null
   },
   {
     "row_id": "21",
@@ -569,12 +569,12 @@
     "wachttijd": "Onbekend: Aanmeldstop-tekst op website zonder datum ('momenteel, februari'); pagina laatst gewijzigd feb 2025 (ouder dan 12 maanden, niet meer betrouwbaar).",
     "bron": "https://bureau-broeders.nl/wachttijden/",
     "doelgroep": null,
-    "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
+    "bron_status": "geen_wachttijd_op_pagina",
+    "laatst_gecontroleerd": "2026-12-21",
+    "bron_laatste_poging": "2026-12-21",
     "wachttijd_oud": "Aanmeldstop; wachttijd is te lang (tekst vermeldt 'momenteel, februari'); pagina laatst gewijzigd 18-02-2025, mogelijk verouderd",
     "weken_sort_oud": null,
-    "bron_fout": ""
+    "bron_fout": "alleen verouderde info: 'Momenteel (februari) hanteer ik een aanmeldstop', pagina gewijzigd 2025-02-18 (ouder dan 12 maanden)"
   },
   {
     "row_id": "22",
@@ -598,9 +598,9 @@
     "bron": "https://www.vanderaalstpsychologie.nl/",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-21",
+    "bron_laatste_poging": "2026-12-21",
+    "bron_fout": null
   },
   {
     "row_id": "23",
@@ -624,9 +624,9 @@
     "bron": "https://www.psychologieberlicum.org/2024/02/08/actuele-wachttijd-2/",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-21",
+    "bron_laatste_poging": "2026-12-21",
+    "bron_fout": null
   },
   {
     "row_id": "24",
@@ -673,13 +673,13 @@
     "weken_sort": null,
     "aanmeld_weken": null,
     "behandel_weken": null,
-    "wachttijd": "Wachtlijst (update 24-11-2026): geen ruimte voor psychologische behandeling; plaatsing op wachtlijst mogelijk; duur tot intake onbekend (soms enkele weken, meestal enkele maanden)",
+    "wachttijd": "Wachtlijst (update 1-12-2026): geen ruimte voor psychologische behandeling en ook geen ruimte op de wachtlijst; duur tot intake niet aan te geven",
     "bron": "https://www.yellowpsychotherapie.com/aanmelding-en-wachttijden/",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-21",
+    "bron_laatste_poging": "2026-12-21",
+    "bron_fout": null
   },
   {
     "row_id": "26",
@@ -699,13 +699,13 @@
     "weken_sort": null,
     "aanmeld_weken": null,
     "behandel_weken": null,
-    "wachttijd": "Aanmeldstop per 8 september 2026 (vermeld op pagina); geen praktijk-wachttijd op pagina",
+    "wachttijd": "Aanmeldstop vanwege de lange wachttijd (vermeld op pagina per 3 december 2026); geen praktijk-wachttijd op pagina",
     "bron": "https://demaasoever.nl/aanmelden/",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-28",
+    "bron_laatste_poging": "2026-12-28",
+    "bron_fout": null
   },
   {
     "row_id": "27",
@@ -729,9 +729,9 @@
     "bron": "https://www.emdrpsychologenvught.nl",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-28",
+    "bron_laatste_poging": "2026-12-28",
+    "bron_fout": null
   },
   {
     "row_id": "28",
@@ -755,9 +755,9 @@
     "bron": "https://psychologenpraktijk-de-terphove.nl/?page_id=45",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-28",
+    "bron_laatste_poging": "2026-12-28",
+    "bron_fout": null
   },
   {
     "row_id": "29",
@@ -780,9 +780,9 @@
     "bron": "https://www.lambertushof.nl/wachttijden",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-28",
+    "bron_laatste_poging": "2026-12-28",
+    "bron_fout": null
   },
   {
     "row_id": "30",
@@ -833,9 +833,9 @@
     "bron": "https://gzpsychologie-coaching.com/",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-21",
+    "bron_laatste_poging": "2026-12-21",
+    "bron_fout": null
   },
   {
     "row_id": "32",
@@ -884,9 +884,9 @@
     "bron": "https://ggzlichtinzicht.nl/wachttijden/",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-21",
+    "bron_laatste_poging": "2026-12-21",
+    "bron_fout": null
   },
   {
     "row_id": "34",
@@ -912,9 +912,9 @@
     "bron": "https://noor-spiegeloog.nl/",
     "doelgroep": null,
     "bron_status": "geen_wachttijd_op_pagina",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": "Homepage en /aanmelden gelezen, maar geen tekst over wachttijd/wachtlijst/aanmeldstop gevonden; aanmeldstop niet meer zichtbaar maar onvoldoende om status te wijzigen (twijfel)"
+    "laatst_gecontroleerd": "2026-12-21",
+    "bron_laatste_poging": "2026-12-21",
+    "bron_fout": "homepage en /aanmelden noemen geen wachttijd, wachtlijst of aanmeldstop"
   },
   {
     "row_id": "35",
@@ -937,10 +937,10 @@
     "wachttijd": "Geen wachtlijst; nieuwe cliënten kunnen vaak binnen enkele dagen starten",
     "bron": "https://www.christydonkers.nl",
     "doelgroep": null,
-    "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "bron_status": "geen_wachttijd_op_pagina",
+    "laatst_gecontroleerd": "2026-12-21",
+    "bron_laatste_poging": "2026-12-21",
+    "bron_fout": "pagina noemt geen wachttijd of wachtlijst"
   },
   {
     "row_id": "36",
@@ -958,16 +958,16 @@
       "trauma"
     ],
     "status": "bekend",
-    "weken_sort": 25,
+    "weken_sort": 31,
     "aanmeld_weken": "39",
     "behandel_weken": null,
-    "wachttijd": "Wachttijden per regioteam (geactualiseerd september 2026) — aanmeld / behandel in weken: Regioteam Bommelerwaard: 33 / 6; Regioteam Den Bosch binnenstad: 25 / 8; Regioteam Den Bosch Noord-West: 40 / 10; Regioteam Den Bosch Zuid-Oost: 16 / 7; Regioteam Meierij: 48 / 6; Regioteam Vught e.o.: 45 / 7; Polikliniek POP: 3 / 2; Psychotraumacentrum: 13 / 12; Polikliniek ouderen: 9 / 3; (Trans)Forensische FACT: 9 / 5; Forensische kliniek: 8 / 1. In een crisissituatie is er geen wachttijd.",
+    "wachttijd": "Wachttijden per regioteam (geactualiseerd december 2026) — aanmeld / behandel in weken: Regioteam Bommelerwaard: 68 / 7; Regioteam Den Bosch binnenstad: 31 / 8; Regioteam Den Bosch Noord-West: 59 / 10; Regioteam Den Bosch Zuid-Oost: 10 / 7; Regioteam Meierij: 58 / 6; Regioteam Vught e.o.: 54 / 7; Polikliniek POP: 3 / 2; Psychotraumacentrum: 20 / 14; Polikliniek ouderen: 10 / 3; (Trans)Forensische FACT: 9 / 5; Forensische kliniek: 8 / 1. Ypse basis GGZ (geactualiseerd 3 december 2026): volwassenen 10 weken, kind & jeugd 6 weken, ADHD-diagnostiek volwassenen 10 weken.",
     "bron": "https://www.reiniervanarkel.nl/clienten/van-aanmelding-tot-start-behandeling",
     "doelgroep": "ouderen",
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-21",
+    "bron_laatste_poging": "2026-12-21",
+    "bron_fout": null
   },
   {
     "row_id": "37",
@@ -985,16 +985,16 @@
       "trauma"
     ],
     "status": "bekend",
-    "weken_sort": 60,
+    "weken_sort": 100,
     "aanmeld_weken": "60",
     "behandel_weken": null,
-    "wachttijd": "Geschatte wachttijd voor intake Engelen/Den Bosch: 60+ weken (peildatum 09-07-2026); wachttijd tussen diagnostiekfase en start behandeling eveneens 60+ weken. Pernette Huijs neemt momenteel geen cliënten meer aan.",
+    "wachttijd": "Geschatte wachttijd voor intake Engelen/Den Bosch: 100+ weken (04-12-2026); wachttijd tussen diagnostiek en start behandeling 50+ weken, varieert per behandelaar. Bij ASR aanmeldstop. Pernette Huijs neemt momenteel geen cliënten meer aan.",
     "bron": "https://psyhuijs.nl/wachttijd-engelen/",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-21",
+    "bron_laatste_poging": "2026-12-21",
+    "bron_fout": null
   },
   {
     "row_id": "38",
@@ -1038,17 +1038,17 @@
       "neurodiversiteit",
       "trauma"
     ],
-    "status": "onbekend",
-    "weken_sort": 4,
-    "aanmeld_weken": "7",
+    "status": "bekend",
+    "weken_sort": 10,
+    "aanmeld_weken": null,
     "behandel_weken": null,
-    "wachttijd": "Specialistische GGZ 's-Hertogenbosch: wachttijd screening 4 weken; totale wachttijd tot behandeling 10 weken (bijgewerkt 05-10-2026)",
+    "wachttijd": "Specialistische GGZ 's-Hertogenbosch: screening ca. 4 weken, totale wachttijd tot behandeling ca. 10 weken; voor Menzis-cliënten in 2027 kan dit oplopen tot meer dan 6 maanden (bijgewerkt 03-12-2026)",
     "bron": "https://innova-ggz.nl/meer-informatie/wachttijden",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-28",
+    "bron_laatste_poging": "2026-12-28",
+    "bron_fout": null
   },
   {
     "row_id": "40",
@@ -1066,15 +1066,15 @@
     ],
     "status": "bekend",
     "weken_sort": 32,
-    "aanmeld_weken": "16",
+    "aanmeld_weken": null,
     "behandel_weken": null,
-    "wachttijd": "Per 1 augustus 2026 publiceert de Viersprong nu ook een aanmeldwachttijd voor volwassenen: 32-50 weken voor een intake. TPO Den Bosch: 20-24 weken. Behandelwachttijden Den Bosch na intake (per 1 augustus 2026): GITPD 16 wk, MBT jong volwassenen 20 wk, Schematherapie groep cluster C 21 wk, Schematherapie individueel (50 sessies) 26 wk, PDT ambulant individueel (DIT) 32 wk, Schematherapie groep jong volwassenen 30 wk, Schematherapie groep cluster B 30 wk.",
+    "wachttijd": "Aanmeldwachttijd volwassenen (per 1 december 2026): 32-50 weken voor een intake, mede afhankelijk van verzekeraar. TPO Den Bosch: 20-24 weken. Behandelwachttijd na intake: 0-12 maanden, afhankelijk van de behandeling.",
     "bron": "https://www.deviersprong.nl/voor-verwijzers-en-gemeenten/wachttijden-voor-volwassenen-vanaf-18-jaar/",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-28",
+    "bron_laatste_poging": "2026-12-28",
+    "bron_fout": null
   },
   {
     "row_id": "41",
@@ -1099,9 +1099,9 @@
     "bron": "https://www.herlaarhof.nl/kinderen-en-jongeren/wachttijden/",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-21",
+    "bron_laatste_poging": "2026-12-21",
+    "bron_fout": null
   },
   {
     "row_id": "42",
@@ -1121,13 +1121,13 @@
     "weken_sort": 11,
     "aanmeld_weken": "14",
     "behandel_weken": null,
-    "wachttijd": "Vestiging Rosmalen Stationsplein: aanmeldwachttijd 10-12 weken (18+; <18: 12-14 weken), behandelwachttijd 2 weken (peildatum 20 november 2026)",
+    "wachttijd": "Vestiging Rosmalen Stationsplein: aanmeldwachttijd 10-12 weken (18+; <18: 14-16 weken), behandelwachttijd 2 weken (peildatum 21 december 2026)",
     "bron": "https://youz.nl/documents/d/youz/wachttijden-youz-1",
     "doelgroep": "jeugd",
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-21",
+    "bron_laatste_poging": "2026-12-21",
+    "bron_fout": null
   },
   {
     "row_id": "43",
@@ -1152,9 +1152,9 @@
     "bron": "https://hemisfeer.nl/aanmelden/",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-21",
+    "bron_laatste_poging": "2026-12-21",
+    "bron_fout": null
   },
   {
     "row_id": "44",
@@ -1176,12 +1176,13 @@
     "aanmeld_weken": null,
     "behandel_weken": null,
     "wachttijd": "Geen aanmeldstop; geen wachttijd in weken vermeld (pagina zonder datum)",
-    "bron": "https://osperon.nl/wachttijden",
+    "bron": "",
     "doelgroep": null,
-    "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "bron_status": "geen_bron",
+    "laatst_gecontroleerd": "2026-12-21",
+    "bron_laatste_poging": "2026-12-21",
+    "bron_fout": "bron noemt al meerdere runs geen wachttijd",
+    "bron_oud": "https://osperon.nl/wachttijden"
   },
   {
     "row_id": "45",
@@ -1201,13 +1202,13 @@
     "weken_sort": null,
     "aanmeld_weken": null,
     "behandel_weken": null,
-    "wachttijd": "Aanmeldstop per 8-6-2026, voor onbepaalde tijd (team Den Bosch Zuidoost)",
+    "wachttijd": "Aanmeldstop per 8-6-2026, tot en met 31-12-2026 (team Den Bosch Zuidoost) (gecontroleerd 21-12-2026)",
     "bron": "https://buurtzorgt.nl/behandelteam/team-den-bosch-zuidoost/",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-21",
+    "bron_laatste_poging": "2026-12-21",
+    "bron_fout": null
   },
   {
     "row_id": "46",
@@ -1231,9 +1232,9 @@
     "bron": "https://willemshuys.nl/noten",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_fout": "",
-    "bron_laatste_poging": "2026-11-30"
+    "laatst_gecontroleerd": "2026-12-28",
+    "bron_fout": null,
+    "bron_laatste_poging": "2026-12-28"
   },
   {
     "row_id": "47",
@@ -1254,13 +1255,13 @@
     "weken_sort": null,
     "aanmeld_weken": null,
     "behandel_weken": null,
-    "wachttijd": "Wachtlijst gesloten (juni 2026); geen nieuwe aanmeldingen mogelijk, geen wachttijd in weken vermeld",
+    "wachttijd": "Wachtlijst gesloten (november/december 2026); geen nieuwe aanmeldingen mogelijk, geen wachttijd in weken vermeld",
     "bron": "https://www.praktijknia.nl/wachttijden",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-28",
+    "bron_laatste_poging": "2026-12-28",
+    "bron_fout": null
   },
   {
     "row_id": "48",
@@ -1284,9 +1285,9 @@
     "bron": "https://www.psychotherapie-steenbeek.nl",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-28",
+    "bron_laatste_poging": "2026-12-28",
+    "bron_fout": null
   },
   {
     "row_id": "49",
@@ -1307,13 +1308,13 @@
     "weken_sort": 2,
     "aanmeld_weken": "2",
     "behandel_weken": null,
-    "wachttijd": "Intake ca. 2 weken. Individueel Breda: Verslaving 20-32wk, Eetstoornis 36wk (afhankelijk van beschikbaarheid). Dagbehandeling Breda: Verslaving CZ/VGZ 12-16wk, Menzis/Achmea/overige 10-12wk; Eetstoornis CZ 40-50wk, VGZ 45-52wk, Menzis/Achmea/overige 20-24wk; Trauma CZ 2-6wk, VGZ 10-20wk, Menzis/Achmea/overige 2-6wk. Klinische opname eetstoornis volwassenen: CZ/Menzis/Achmea/overige 2-6wk, VGZ 18-22wk. Pagina toont alleen locatie Breda; metadata wijziging 28-09-2026.",
+    "wachttijd": "Intake ca. 2 weken. Individueel Breda: Verslaving 20-32wk, Eetstoornis 36wk (afhankelijk van beschikbaarheid). Dagbehandeling Breda: Verslaving alle verzekeraars 2-6wk; Eetstoornis CZ 40-50wk, VGZ 45-52wk, Menzis/Achmea/overige 20-24wk; Trauma CZ 2-6wk, VGZ 10-20wk, Menzis/Achmea/overige 2-6wk. Klinische opname eetstoornis volwassenen: CZ/Menzis/Achmea/overige 2-6wk, VGZ 18-22wk. Pagina toont ook Halsteren, Weert, Zuid-Afrika; actualisatieweek leeg, metadata wijziging 21-12-2026 (gecontroleerd 21-12-2026)",
     "bron": "https://changesggz.nl/wachttijden/",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-21",
+    "bron_laatste_poging": "2026-12-21",
+    "bron_fout": null
   },
   {
     "row_id": "50",
@@ -1337,9 +1338,9 @@
     "bron": "https://www.ggzbreburg.nl/over-ggz-breburg/wachttijden",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-28",
+    "bron_laatste_poging": "2026-12-28",
+    "bron_fout": null
   },
   {
     "row_id": "51",
@@ -1355,16 +1356,16 @@
       "trauma"
     ],
     "status": "bekend",
-    "weken_sort": 13,
+    "weken_sort": 20,
     "aanmeld_weken": "17",
     "behandel_weken": null,
-    "wachttijd": "Aanmeldwachttijd 13 weken, behandelwachttijd 12 weken (rij 'Psychotraumacentrum' op wachttijdpagina Reinier van Arkel, geactualiseerd september 2026)",
+    "wachttijd": "Aanmeldwachttijd 20 weken, behandelwachttijd 14 weken (rij 'Psychotraumacentrum' op wachttijdpagina Reinier van Arkel, geactualiseerd december 2026)",
     "bron": "https://www.reiniervanarkel.nl/clienten/van-aanmelding-tot-start-behandeling",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-21",
+    "bron_laatste_poging": "2026-12-21",
+    "bron_fout": null
   },
   {
     "row_id": "52",
@@ -1387,11 +1388,11 @@
     "bron": "https://www.tcnl.nl/wachttijden",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
+    "laatst_gecontroleerd": "2026-12-21",
+    "bron_laatste_poging": "2026-12-21",
     "wachttijd_oud": "Wachttijd 10 weken (status augustus 2025 vermeld op de site; mogelijk niet het meest recente cijfer maar enige expliciete vermelding gevonden na herhaalde controle via Chrome)",
     "weken_sort_oud": 10,
-    "bron_fout": ""
+    "bron_fout": null
   },
   {
     "row_id": "53",
@@ -1407,16 +1408,16 @@
       "trauma"
     ],
     "status": "bekend",
-    "weken_sort": 3,
+    "weken_sort": 4.5,
     "aanmeld_weken": "3",
     "behandel_weken": null,
-    "wachttijd": "PTSS Behandeling: wachttijd intake 2-4 weken, wachttijd behandeling 2-8 weken (actuele wachttijden bijgewerkt 16-11-2026); NZA-tabel Trauma- en stressgerelateerde stoornissen: wachttijd intake 5 weken, wachttijd behandeling 7 weken (NZA-tabel bijgewerkt 30-11-2026)",
+    "wachttijd": "PTSS Behandeling: wachttijd intake 3-6 weken, wachttijd behandeling 2-4 weken (actuele wachttijden bijgewerkt 21-12-2026); NZA-tabel Trauma- en stressgerelateerde stoornissen: wachttijd intake 5 weken, wachttijd behandeling 7 weken (NZA-tabel bijgewerkt 21-12-2026)",
     "bron": "https://www.psytrec.nl/aanmelden/wachttijden",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-21",
+    "bron_laatste_poging": "2026-12-21",
+    "bron_fout": null
   },
   {
     "row_id": "54",
@@ -1433,16 +1434,16 @@
       "verslaving"
     ],
     "status": "bekend",
-    "weken_sort": 11,
+    "weken_sort": 13,
     "aanmeld_weken": "9",
     "behandel_weken": null,
-    "wachttijd": "Geschatte wachttijd 10 tot 12 weken (laatst bijgewerkt 23-11-2026)",
+    "wachttijd": "Geschatte wachttijd 12 tot 14 weken (laatst bijgewerkt 14-12-2026)",
     "bron": "https://www.u-center.nl/waarom-bij-u-center/wachttijden",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-21",
+    "bron_laatste_poging": "2026-12-21",
+    "bron_fout": null
   },
   {
     "row_id": "55",
@@ -1461,13 +1462,13 @@
     "weken_sort": null,
     "aanmeld_weken": null,
     "behandel_weken": null,
-    "wachttijd": "Aanmeldstop voor individuele behandelingen en diagnostiekaanvragen; geen verwijzingen of wachtlijst-registratie mogelijk op dit moment",
+    "wachttijd": "Gesloten voor verwijzingen; wel aanmelden mogelijk voor interesselijst (geopend 8-4-2026), bijna 200 mensen op de lijst, verwachte wachttijd meerdere jaren (update 20-7-2026)",
     "bron": "https://www.centrumvoortransitie.nl/trauma-en-transitie/voor-clienten/",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-21",
+    "bron_laatste_poging": "2026-12-21",
+    "bron_fout": null
   },
   {
     "row_id": "56",
@@ -1489,10 +1490,10 @@
     "wachttijd": "Geen wachtlijst; nieuwe cliënten kunnen binnen een paar weken starten (volgens praktijk zelf)",
     "bron": "https://www.psychotherapiepraktijktruijens.nl/voorstellen",
     "doelgroep": null,
-    "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "bron_status": "geen_wachttijd_op_pagina",
+    "laatst_gecontroleerd": "2026-12-21",
+    "bron_laatste_poging": "2026-12-21",
+    "bron_fout": "bio-pagina zonder wachttijdinfo (verwijst naar aparte Aanmelden/Contact-pagina)"
   },
   {
     "row_id": "57",
@@ -1517,9 +1518,9 @@
     "bron": "https://praktijkdevesting.nl/en/",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-21",
+    "bron_laatste_poging": "2026-12-21",
+    "bron_fout": null
   },
   {
     "row_id": "58",
@@ -1543,10 +1544,10 @@
     "wachttijd": "Aanmeldstop; geen nieuwe aanmeldingen mogelijk op dit moment; update 7 juli 2026",
     "bron": "https://praktijkkarimi.nl/contact/",
     "doelgroep": null,
-    "bron_status": "onbereikbaar",
-    "laatst_gecontroleerd": "2026-11-16",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": "HTTP 500 databasefout op site (ook in browser)"
+    "bron_status": "ok",
+    "laatst_gecontroleerd": "2026-12-21",
+    "bron_laatste_poging": "2026-12-21",
+    "bron_fout": null
   },
   {
     "row_id": "59",
@@ -1572,9 +1573,9 @@
     "bron": "https://www.ggzmomentum.nl/actuele-wachttijden/",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-21",
+    "bron_laatste_poging": "2026-12-21",
+    "bron_fout": null
   },
   {
     "row_id": "60",
@@ -1599,9 +1600,9 @@
     "bron": "https://www.yeswecanclinics.nl/actuele-wachttijden",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-21",
+    "bron_laatste_poging": "2026-12-21",
+    "bron_fout": null
   },
   {
     "row_id": "61",
@@ -1617,16 +1618,16 @@
       "trauma"
     ],
     "status": "bekend",
-    "weken_sort": 16,
+    "weken_sort": 39,
     "aanmeld_weken": "16",
     "behandel_weken": null,
-    "wachttijd": "Totale wachttijd tot kennismakingsgesprek: circa 4 maanden (16 weken); triage binnen 2 weken na aanmelding; bijgewerkt juni 2026",
+    "wachttijd": "Totale wachttijd tot kennismakingsgesprek: circa 9 maanden (ca. 39 weken); triage binnen 2 weken na aanmelding; terugkoppelingsgesprek 2 weken na kennismaking. (Laatst bijgewerkt: december 2026)",
     "bron": "https://www.levuraggz.nl/wachttijden",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-21",
+    "bron_laatste_poging": "2026-12-21",
+    "bron_fout": null
   },
   {
     "row_id": "62",
@@ -1753,9 +1754,9 @@
     "bron": "https://www.expertisecentrumgroen.nl",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-21",
+    "bron_laatste_poging": "2026-12-21",
+    "bron_fout": null
   },
   {
     "row_id": "67",
@@ -1776,13 +1777,13 @@
     "weken_sort": 16,
     "aanmeld_weken": "16-20",
     "behandel_weken": null,
-    "wachttijd": "Wachttijd intakegesprek 16-20 weken (pagina laatst gewijzigd 14-01-2026)",
+    "wachttijd": "Wachttijd intakegesprek 16-20 weken (pagina laatst gewijzigd 16-12-2026)",
     "bron": "https://saleemggz.nl/",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-28",
+    "bron_laatste_poging": "2026-12-28",
+    "bron_fout": null
   },
   {
     "row_id": "68",
@@ -1807,9 +1808,9 @@
     "bron": "https://walboomerspsychologie.nl/wachttijden/",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-28",
+    "bron_laatste_poging": "2026-12-28",
+    "bron_fout": null
   },
   {
     "row_id": "69",
@@ -1833,9 +1834,9 @@
     "bron": "https://www.debuitenpsychotherapeut.nl/",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-21",
+    "bron_laatste_poging": "2026-12-21",
+    "bron_fout": null
   },
   {
     "row_id": "70",
@@ -1984,8 +1985,8 @@
     "doelgroep": null,
     "bron_status": "dode_url",
     "laatst_gecontroleerd": null,
-    "bron_fout": "404 (ook in browser); geen nieuwe URL gevonden",
-    "bron_laatste_poging": "2026-11-30"
+    "bron_fout": "404 (ook in browser)",
+    "bron_laatste_poging": "2026-12-21"
   },
   {
     "row_id": "76",
@@ -2797,7 +2798,7 @@
     "bron_status": "onbereikbaar",
     "laatst_gecontroleerd": null,
     "bron_fout": "403 Forbidden (ook in browser)",
-    "bron_laatste_poging": "2026-11-30"
+    "bron_laatste_poging": "2026-12-21"
   },
   {
     "row_id": "108",
@@ -2822,7 +2823,7 @@
     "bron_status": "onbereikbaar",
     "laatst_gecontroleerd": null,
     "bron_fout": "403 Forbidden (ook in browser)",
-    "bron_laatste_poging": "2026-11-30"
+    "bron_laatste_poging": "2026-12-21"
   },
   {
     "row_id": "109",
@@ -2992,9 +2993,9 @@
     "bron": "https://detroostboom.nl/",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-21",
+    "bron_laatste_poging": "2026-12-21",
+    "bron_fout": null
   },
   {
     "row_id": "116",
@@ -3038,9 +3039,9 @@
     "bron": "https://www.vanwissenverlieservaringen.nl/",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-21",
+    "bron_laatste_poging": "2026-12-21",
+    "bron_fout": null
   },
   {
     "row_id": "118",
@@ -3063,9 +3064,9 @@
     "bron": "https://praktijkziz.nl/veelgestelde-vragen/",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-21",
+    "bron_laatste_poging": "2026-12-21",
+    "bron_fout": null
   },
   {
     "row_id": "119",
@@ -3286,9 +3287,9 @@
     "bron": "https://www.burnoutpreventienederland.nl/",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-21",
+    "bron_laatste_poging": "2026-12-21",
+    "bron_fout": null
   },
   {
     "row_id": "129",
@@ -3412,17 +3413,18 @@
     "cats": [
       "stress_en_burnout"
     ],
-    "status": "bekend",
-    "weken_sort": 3,
+    "status": "onbekend",
+    "weken_sort": null,
     "aanmeld_weken": "3",
     "behandel_weken": null,
-    "wachttijd": "Meestal binnen 2 tot 3 weken een afspraak mogelijk",
-    "bron": "https://stresswise.nl/act-therapie/rosmalen/",
+    "wachttijd": "Geen wachttijd vermeld; Stresswise meldt: 'Op dit moment hebben we geen ACT therapeut voor deze locatie (Rosmalen). Online therapie is wel mogelijk.' Marian Rekers niet meer genoemd (gecontroleerd 21-12-2026)",
+    "bron": "",
     "doelgroep": null,
-    "bron_status": "geen_wachttijd_op_pagina",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": "Pagina noemt geen wachttijd meer (geen '2 tot 3 weken'); wel: 'Op dit moment hebben we geen ACT therapeut voor deze locatie.' Twijfel of dit Marian Rekers betreft, daarom geen wijziging voorgesteld; handmatige controle aanbevolen"
+    "bron_status": "geen_bron",
+    "laatst_gecontroleerd": "2026-12-21",
+    "bron_laatste_poging": "2026-12-21",
+    "bron_fout": "bron noemt al meerdere runs geen wachttijd",
+    "bron_oud": "https://stresswise.nl/act-therapie/rosmalen/"
   },
   {
     "row_id": "135",
@@ -3639,9 +3641,9 @@
     "bron": "https://www.vandenbosch-kroes.nl/volwassenen/wachttijden/",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-21",
+    "bron_laatste_poging": "2026-12-21",
+    "bron_fout": null
   },
   {
     "row_id": "145",
@@ -3664,9 +3666,9 @@
     "bron": "https://psychologenpraktijkbeleef.nl/afspraak-maken/",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-21",
+    "bron_laatste_poging": "2026-12-21",
+    "bron_fout": null
   },
   {
     "row_id": "146",
@@ -3689,9 +3691,9 @@
     "bron": "https://www.hoffmanderoijpsychologen.nl/contact/",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-21",
+    "bron_laatste_poging": "2026-12-21",
+    "bron_fout": null
   },
   {
     "row_id": "147",
@@ -3710,13 +3712,13 @@
     "weken_sort": 8,
     "aanmeld_weken": "20",
     "behandel_weken": null,
-    "wachttijd": "Aanmeldingswachttijd (bijgewerkt 2 november 2026): Volwassenen: 8 weken; Kinderen & jongeren: 8 weken; Online behandeling (alleen volwassenen): 1-2 weken. Geen behandelwachttijd. Let op: aanmeldstop voor verzekerden van Zilveren Kruis, Interpolis, IAK/Avéro Achmea, FBTO en De Friesland.",
+    "wachttijd": "Aanmeldingswachttijd (bijgewerkt 1 december 2026): Volwassenen Zaltbommel: 7-8 weken; Volwassenen Den Bosch: 8-9 weken; Online (beeldbellen): 1-2 weken; Kinderen & jongeren (tot 18): 9-10 weken. Geen behandelwachttijd. Zilveren Kruis-verzekerden: circa 8 weken extra (te laag omzetplafond 2027).",
     "bron": "https://www.psychologenbommelerwaard.nl/praktijkinfo/actuele-wachttijd/",
     "doelgroep": "alle leeftijden",
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-21",
+    "bron_laatste_poging": "2026-12-21",
+    "bron_fout": null
   },
   {
     "row_id": "148",
@@ -3739,9 +3741,9 @@
     "bron": "https://www.ppns.nl/wachttijden/",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-21",
+    "bron_laatste_poging": "2026-12-21",
+    "bron_fout": null
   },
   {
     "row_id": "149",
@@ -3763,10 +3765,10 @@
     "wachttijd": "Intake volwassenen: 16 weken; behandeling volwassenen na intake: 2 weken (vestiging Rosmalen, bijgewerkt november 2026)",
     "bron": "https://www.btsw.nl/volwassenen/psychologische-hulpverlening-binnen-vergoeding-zorgverzekering/wachttijden-per-vestiging/",
     "doelgroep": null,
-    "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "bron_status": "onbereikbaar",
+    "laatst_gecontroleerd": "2026-12-21",
+    "bron_laatste_poging": "2026-12-28",
+    "bron_fout": "robots.txt niet leesbaar; browser: time-out"
   },
   {
     "row_id": "150",
@@ -3789,9 +3791,9 @@
     "bron": "https://gzpsychologie-coaching.com/",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-21",
+    "bron_laatste_poging": "2026-12-21",
+    "bron_fout": null
   },
   {
     "row_id": "151",
@@ -3807,16 +3809,16 @@
       "angst_en_stemming"
     ],
     "status": "bekend",
-    "weken_sort": 2,
-    "aanmeld_weken": "10",
+    "weken_sort": 3,
+    "aanmeld_weken": null,
     "behandel_weken": null,
-    "wachttijd": "Aanmeldingswachttijd: 2 weken (peildatum 24-11-2026). Geen aparte behandelwachttijd - behandeling volgt aansluitend op de intake.",
+    "wachttijd": "Aanmeldingswachttijd: 3 weken (peildatum 22-12-2026). Geen aparte behandelwachttijd - behandeling volgt aansluitend op de intake.",
     "bron": "https://psychologenpraktijkhaga.nl/behandelingen/wachttijden/",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-28",
+    "bron_laatste_poging": "2026-12-28",
+    "bron_fout": null
   },
   {
     "row_id": "152",
@@ -3860,9 +3862,9 @@
     "bron": "https://www.psychologenpraktijkdefontein.nl/",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-28",
+    "bron_laatste_poging": "2026-12-28",
+    "bron_fout": null
   },
   {
     "row_id": "154",
@@ -3885,9 +3887,9 @@
     "bron": "https://www.psychologiepraktijkmaaspoort.nl/patientenportaal/",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-21",
+    "bron_laatste_poging": "2026-12-21",
+    "bron_fout": null
   },
   {
     "row_id": "155",
@@ -3952,19 +3954,19 @@
     "cats": [
       "angst_en_stemming"
     ],
-    "status": "onbekend",
-    "weken_sort": null,
+    "status": "bekend",
+    "weken_sort": 5,
     "aanmeld_weken": "12-14",
     "behandel_weken": "2-3",
-    "wachttijd": "Onbekend: Laatste wachttijd bijgewerkt 06-03-2025 (ouder dan 12 maanden, niet meer betrouwbaar).",
+    "wachttijd": "Wachttijd intake: 5-6 weken; start behandeling binnen 2-3 weken na intake (vergoede en onvergoede zorg) (update wachttijden 16-12-2026)",
     "bron": "https://www.flowpsychologie.nl/werkwijze-en-wachttijd/",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
+    "laatst_gecontroleerd": "2026-12-21",
+    "bron_laatste_poging": "2026-12-21",
     "wachttijd_oud": "Aanmeldwachttijd: 12-14 weken; behandelwachttijd: 2-3 weken (bijgewerkt 06-03-2025)",
     "weken_sort_oud": 12,
-    "bron_fout": ""
+    "bron_fout": null
   },
   {
     "row_id": "158",
@@ -3981,16 +3983,16 @@
       "neurodiversiteit"
     ],
     "status": "bekend",
-    "weken_sort": 17,
+    "weken_sort": 26,
     "aanmeld_weken": null,
     "behandel_weken": null,
-    "wachttijd": "Wachttijd (peildatum 1 oktober 2026): ca. 4-5 maanden (17-22 weken) voor diagnostiek; ca. 8 maanden voor behandeling.",
+    "wachttijd": "Wachttijd (peildatum 1 december 2026): ongeveer 6 maanden (ca. 26 weken) voor diagnostiek; ongeveer 12 maanden voor behandeling.",
     "bron": "https://www.ppleenderskiep.nl/wachttijd-en-kosten",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-21",
+    "bron_laatste_poging": "2026-12-21",
+    "bron_fout": null
   },
   {
     "row_id": "159",
@@ -4013,9 +4015,9 @@
     "bron": "https://www.marijkeverhoeven.nl/",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-21",
+    "bron_laatste_poging": "2026-12-21",
+    "bron_fout": null
   },
   {
     "row_id": "160",
@@ -4038,9 +4040,9 @@
     "bron": "https://ta-therapie.nl/",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-21",
+    "bron_laatste_poging": "2026-12-21",
+    "bron_fout": null
   },
   {
     "row_id": "161",
@@ -4056,16 +4058,16 @@
       "angst_en_stemming"
     ],
     "status": "bekend",
-    "weken_sort": 5,
+    "weken_sort": 1,
     "aanmeld_weken": null,
     "behandel_weken": null,
     "wachttijd": "Aanmelden weer mogelijk; ruimte voor nieuwe intakes vanaf 4 januari 2027 (laatst bijgewerkt 24 november 2026)",
     "bron": "https://fennekeveenpsychologie.nl/aanmelden/",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-28",
+    "bron_laatste_poging": "2026-12-28",
+    "bron_fout": null
   },
   {
     "row_id": "162",
@@ -4081,16 +4083,16 @@
       "angst_en_stemming"
     ],
     "status": "bekend",
-    "weken_sort": 1,
+    "weken_sort": 3,
     "aanmeld_weken": null,
     "behandel_weken": null,
-    "wachttijd": "Intake 1-2 weken; behandeling na intake: 0 weken (uiterlijk binnen 2 weken starten) (laatste update 6-10-2026)",
+    "wachttijd": "Intake 3 weken; behandeling na intake: 0 weken (uiterlijk binnen 2 weken starten) (laatste update 22-12-2026)",
     "bron": "https://www.psychologiepraktijkdekleijn.nl/contact",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-28",
+    "bron_laatste_poging": "2026-12-28",
+    "bron_fout": null
   },
   {
     "row_id": "163",
@@ -4152,12 +4154,12 @@
     "aanmeld_weken": null,
     "behandel_weken": null,
     "wachttijd": "Aanmeldingsstop in 's-Hertogenbosch wegens grote drukte; in Doorwerth nog ruimte voor nieuwe behandelingen",
-    "bron": "https://www.systeemtherapie.net/",
+    "bron": "https://www.systeemtherapie.net/contact/aanmelding-en-informatie",
     "doelgroep": null,
-    "bron_status": "geen_wachttijd_op_pagina",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": "Homepage noemt geen aanmeldstop of wachttijd meer (alleen 'Indien u zich aanmeldt maak ik zo spoedig mogelijk een afspraak met u'); dat de aanmeldstop is opgeheven staat er niet expliciet, dus bij twijfel geen wijziging"
+    "bron_status": "ok",
+    "laatst_gecontroleerd": "2026-12-28",
+    "bron_laatste_poging": "2026-12-28",
+    "bron_fout": null
   },
   {
     "row_id": "166",
@@ -4222,9 +4224,9 @@
     "bron": "https://www.tweevoudpsychologie.nl/",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-21",
+    "bron_laatste_poging": "2026-12-21",
+    "bron_fout": null
   },
   {
     "row_id": "169",
@@ -4247,9 +4249,9 @@
     "bron": "https://affecttherapie.nl/contact/",
     "doelgroep": null,
     "bron_status": "geen_wachttijd_op_pagina",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": "Contactpagina (gewijzigd 2026-02-03) noemt geen wachttijd of aanmeldstop, alleen 'Het is altijd mogelijk te mailen of bellen voor een afspraak.' Let op: de huidige status 'aanmeldstop' spreekt de huidige wachttijdtekst tegen, maar de pagina geeft geen duidelijke wachttijd, dus geen wijziging voorgesteld"
+    "laatst_gecontroleerd": "2026-12-21",
+    "bron_laatste_poging": "2026-12-21",
+    "bron_fout": "pagina gelezen, geen wachttijd/aanmeldstop-tekst"
   },
   {
     "row_id": "170",
@@ -4272,9 +4274,9 @@
     "bron": "https://www.eft.nl/eft_relatietherapeuten/den%20bosch/leenards",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-21",
+    "bron_laatste_poging": "2026-12-21",
+    "bron_fout": null
   },
   {
     "row_id": "171",
@@ -4359,10 +4361,10 @@
     "wachttijd": "Wachttijd momenteel meer dan 12 weken voor zowel BGGZ als SGGZ; aanmelden is daardoor momenteel niet mogelijk (aanmeldstop). Bij te lange wachttijd kan wachtlijstbemiddeling via de zorgverzekeraar een intake binnen 4 weken en start behandeling binnen 10 weken na intake realiseren",
     "bron": "https://www.praktijkbaeten.nl/informatie/informatie-voor-verwijzers/",
     "doelgroep": null,
-    "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "bron_status": "geen_wachttijd_op_pagina",
+    "laatst_gecontroleerd": "2026-12-21",
+    "bron_laatste_poging": "2026-12-21",
+    "bron_fout": "verwijzerspagina verwijst voor wachttijd naar aanmeldingsformulier-pagina; die wel gelezen"
   },
   {
     "row_id": "175",
@@ -4386,8 +4388,8 @@
     "doelgroep": null,
     "bron_status": "dode_url",
     "laatst_gecontroleerd": null,
-    "bron_fout": "404 op eft.nl (browser); geen nieuwe URL via zoeken",
-    "bron_laatste_poging": "2026-11-30"
+    "bron_fout": "404 (ook in browser); geen nieuwe URL gevonden via zoeken",
+    "bron_laatste_poging": "2026-12-21"
   },
   {
     "row_id": "176",
@@ -4473,9 +4475,9 @@
     "bron": "https://www.eft.nl/vught/hollander,%20sandra%20den",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-28",
+    "bron_laatste_poging": "2026-12-28",
+    "bron_fout": null
   },
   {
     "row_id": "180",
@@ -4511,17 +4513,17 @@
     "cats": [
       "relatie_en_seksualiteit"
     ],
-    "status": "aanmeldstop",
-    "weken_sort": null,
+    "status": "bekend",
+    "weken_sort": 6,
     "aanmeld_weken": null,
     "behandel_weken": null,
-    "wachttijd": "Cliëntenstop; geen wachtlijst, aanmelden heeft geen zin.",
+    "wachttijd": "Korte wachtlijst van ongeveer 6 weken; geen cliëntenstop meer vermeld (gecontroleerd 21-12-2026)",
     "bron": "https://www.compassieencognitie.nl/",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-28",
+    "bron_laatste_poging": "2026-12-28",
+    "bron_fout": null
   },
   {
     "row_id": "182",
@@ -4583,16 +4585,16 @@
       "neurodiversiteit"
     ],
     "status": "bekend",
-    "weken_sort": 12,
+    "weken_sort": 8,
     "aanmeld_weken": "16",
     "behandel_weken": null,
-    "wachttijd": "Wachttijden per zorgverzekeraar (bijgewerkt 07-10-2026): Aevitae/Care4Life 12wk; DSW/inTwente/Stad Holland 16wk; Zorg&Zekerheid/AZVZ aanmeldstop; VGZ e.a. 35wk; Salland/ZorgDirect 35wk; ONVZ/VvAA 40wk; Achmea/Zilveren Kruis e.a. 65wk; a.s.r. 65wk; Menzis e.a. 70wk (geen contract); CZ e.a. 78wk. Geen vestiging nabij Den Bosch.",
+    "wachttijd": "Wachttijden per zorgverzekeraar (bijgewerkt 10-12-2026): Aevitae/Care4Life 8 wk; VGZ e.a. 20 wk; Zorg&Zekerheid/AZVZ 30 wk; Salland/ZorgDirect 35 wk; ONVZ/VvAA 40 wk; Achmea/Zilveren Kruis e.a. 65 wk; a.s.r. 65 wk; Menzis e.a. 70 wk (geen contract); CZ e.a. 78 wk; DSW/inTwente/Stad Holland niet bekend (geen contract, onderhandelingen lopen). Geen vestiging nabij Den Bosch.",
     "bron": "https://adhdcentraal.nl/wachttijden/",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-21",
+    "bron_laatste_poging": "2026-12-21",
+    "bron_fout": null
   },
   {
     "row_id": "185",
@@ -4615,9 +4617,9 @@
     "bron": "https://www.praktijkvandewiel.nl/over/actuele-wachttijden/",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-21",
+    "bron_laatste_poging": "2026-12-21",
+    "bron_fout": null
   },
   {
     "row_id": "186",
@@ -4640,9 +4642,9 @@
     "bron": "https://www.psychologiecentraal.nl/",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-21",
+    "bron_laatste_poging": "2026-12-21",
+    "bron_fout": null
   },
   {
     "row_id": "187",
@@ -4666,9 +4668,9 @@
     "bron": "https://psychologenpraktijkperspectief.nl/volwassenen/aanmelding/",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-21",
+    "bron_laatste_poging": "2026-12-21",
+    "bron_fout": null
   },
   {
     "row_id": "188",
@@ -4691,9 +4693,9 @@
     "bron": "https://ppfcentrum.nl/aanmelden/",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-21",
+    "bron_laatste_poging": "2026-12-21",
+    "bron_fout": null
   },
   {
     "row_id": "189",
@@ -4717,8 +4719,8 @@
     "doelgroep": null,
     "bron_status": "onbereikbaar",
     "laatst_gecontroleerd": null,
-    "bron_fout": "robots-blokkade WebFetch; navigatie in browser geweigerd",
-    "bron_laatste_poging": "2026-11-30"
+    "bron_fout": "WebFetch: robots.txt onleesbaar; ingebouwde browser: navigatie mislukt",
+    "bron_laatste_poging": "2026-12-21"
   },
   {
     "row_id": "190",
@@ -4733,17 +4735,17 @@
     "cats": [
       "neurodiversiteit"
     ],
-    "status": "bekend",
-    "weken_sort": 39,
+    "status": "aanmeldstop",
+    "weken_sort": null,
     "aanmeld_weken": null,
     "behandel_weken": null,
-    "wachttijd": "Minimaal 9 maanden wachttijd (contactpagina: 'lange wachtlijst. Houd rekening met een wachttijd van minimaal 9 maanden'; geen datum op pagina)",
+    "wachttijd": "Aanmeldstop, ook voor de wachtlijst (contactpagina: 'vanwege een lange wachtlijst heb ik een AANMELDSTOP (óók voor de wachtlijst)'; gecontroleerd 21-12-2026)",
     "bron": "https://www.jokeheusinkveld.nl/contact/",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-21",
+    "bron_laatste_poging": "2026-12-21",
+    "bron_fout": null
   },
   {
     "row_id": "191",
@@ -4897,9 +4899,9 @@
     "bron": "https://sensazorg.nl/voor-verwijzers/wachttijden/",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-28",
+    "bron_laatste_poging": "2026-12-28",
+    "bron_fout": null
   },
   {
     "row_id": "198",
@@ -4923,8 +4925,8 @@
     "doelgroep": null,
     "bron_status": "dode_url",
     "laatst_gecontroleerd": null,
-    "bron_fout": "404 (browser); homepage bevat geen wachttijd-link, zoeken leverde niets op",
-    "bron_laatste_poging": "2026-11-30"
+    "bron_fout": "404 (ook in browser); geen wachttijd-link op homepage, niets gevonden via zoeken",
+    "bron_laatste_poging": "2026-12-21"
   },
   {
     "row_id": "199",
@@ -4943,13 +4945,13 @@
     "weken_sort": 12,
     "aanmeld_weken": "32",
     "behandel_weken": null,
-    "wachttijd": "Intake per locatie (bijgewerkt 24-11-2026): Capelle Schollevaar 24 wk; Digitale poli 15 wk; Gouda Volwassenen 40 wk; Hoogvliet 27 wk; Intercultureel Amsterdam 14 wk; Intercultureel Rotterdam 14 wk; Intercultureel Tilburg 12 wk; Intercultureel Utrecht 11 wk; Naaldwijk Westland 17 wk; Rotterdam Alexander 23 wk; Sliedrecht 17 wk; Vruchtenburg Leiden 0 wk; Westblaak Rotterdam 12 wk; Zorgboulevard Rotterdam 20 wk. Geen locatie in Den Bosch genoemd.",
+    "wachttijd": "Intake per locatie (bijgewerkt 11-12-2026): Capelle Schollevaar 24 wk; Digitale poli 16 wk; Gouda Volwassenen 36 wk; Hoogvliet 27 wk; Intercultureel Amsterdam 14 wk; Intercultureel Rotterdam 14 wk; Intercultureel Tilburg 12 wk; Intercultureel Utrecht 11 wk; Intercultureel Vlaardingen geen wachttijd vermeld; Naaldwijk Westland 16 wk; Rotterdam Alexander 25 wk; Sliedrecht 12 wk; Vruchtenburg Leiden 5 wk; Westblaak Rotterdam 9 wk; Zorgboulevard Rotterdam 18 wk. Geen locatie in Den Bosch genoemd.",
     "bron": "https://www.fortavolwassenen.nl/wachttijden",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-21",
+    "bron_laatste_poging": "2026-12-21",
+    "bron_fout": null
   },
   {
     "row_id": "200",
@@ -4973,9 +4975,9 @@
     "bron": "https://ggzvoorelkaar.nl/wachttijden/",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-21",
+    "bron_laatste_poging": "2026-12-21",
+    "bron_fout": null
   },
   {
     "row_id": "201",
@@ -4992,16 +4994,16 @@
       "cultuur_en_religie"
     ],
     "status": "bekend",
-    "weken_sort": 3,
+    "weken_sort": 6,
     "aanmeld_weken": "3",
     "behandel_weken": null,
-    "wachttijd": "Wageningen: 3 weken aanmeld, 1 week behandel / Tiel: 2 weken aanmeld, 1 week behandel",
+    "wachttijd": "Wageningen: 6 weken aanmeld, 2 weken behandel / Tiel: 6 weken aanmeld, 2 weken behandel / Poolse cliënten: 5 weken aanmeld (gecontroleerd 21-12-2026)",
     "bron": "https://ggzvoorjou.nl/behandeling/wachttijd/",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-21",
+    "bron_laatste_poging": "2026-12-21",
+    "bron_fout": null
   },
   {
     "row_id": "202",
@@ -5025,9 +5027,9 @@
     "bron": "https://ggzkeizersgracht.nl/wachttijden/",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-21",
+    "bron_laatste_poging": "2026-12-21",
+    "bron_fout": null
   },
   {
     "row_id": "203",
@@ -5043,16 +5045,16 @@
       "cultuur_en_religie"
     ],
     "status": "bekend",
-    "weken_sort": 25,
+    "weken_sort": 40,
     "aanmeld_weken": "25-50",
     "behandel_weken": null,
-    "wachttijd": "Geen locatie nabij Den Bosch. Dichtsbijzijnde: Zwolle 25 weken, Hoevelaken 10 weken (BGGZ), Ede 19 weken. Bijgewerkt 30-06-2026",
+    "wachttijd": "Geen locatie nabij Den Bosch. Dichtsbijzijnde (aanmeldwachttijd): Zwolle 40 weken, Hoevelaken 12 weken, Ede 20 weken. Bijgewerkt 15-12-2026",
     "bron": "https://www.eleos.nl/wachttijden/",
     "doelgroep": null,
-    "bron_status": "geen_wachttijd_op_pagina",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": "JS-pagina: tabel 'wachttijden per locatie' leeg in opgehaalde tekst; Zwolle/Hoevelaken/Ede niet zichtbaar, alleen Kliniek De fontein (klinisch/deeltijd). Bij twijfel geen wijziging."
+    "bron_status": "ok",
+    "laatst_gecontroleerd": "2026-12-21",
+    "bron_laatste_poging": "2026-12-21",
+    "bron_fout": null
   },
   {
     "row_id": "204",
@@ -5138,9 +5140,9 @@
     "bron": "https://willemshuys.nl/merillas",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_fout": "",
-    "bron_laatste_poging": "2026-11-30"
+    "laatst_gecontroleerd": "2026-12-28",
+    "bron_fout": null,
+    "bron_laatste_poging": "2026-12-28"
   },
   {
     "row_id": "208",
@@ -5184,9 +5186,9 @@
     "bron": "https://www.motylinska.eu/",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-21",
+    "bron_laatste_poging": "2026-12-21",
+    "bron_fout": null
   },
   {
     "row_id": "210",
@@ -5233,10 +5235,10 @@
     "wachttijd": "Geen wachtlijst: praktijk werkt via Psyned, is onafhankelijk en werkt niet met zorgverzekeraars, waardoor er volgens Psyned geen wachtlijst is.",
     "bron": "https://www.psyned.nl/psycholoog/noord-holland/hoofddorp/anna-diament/",
     "doelgroep": null,
-    "bron_status": "dode_url",
-    "laatst_gecontroleerd": "2026-10-20",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": "profiel verwijderd: redirect naar algemene Psyned-pagina Hoofddorp"
+    "bron_status": "ok",
+    "laatst_gecontroleerd": "2026-12-21",
+    "bron_laatste_poging": "2026-12-21",
+    "bron_fout": null
   },
   {
     "row_id": "212",
@@ -5294,16 +5296,16 @@
       "verslaving"
     ],
     "status": "bekend",
-    "weken_sort": 9,
+    "weken_sort": 8,
     "aanmeld_weken": "2",
     "behandel_weken": null,
-    "wachttijd": "Basis GGZ Vught – Den Bosch: aanmeldwachttijd 9 weken (intake digitaal), behandelwachttijd 5 weken; Specialistische GGZ Den Bosch: aanmeldwachttijd 4 weken, behandelwachttijd 13 weken (peildatum 02-11-2026)",
+    "wachttijd": "Basis GGZ Vught – Den Bosch: aanmeldwachttijd 8 weken, behandelwachttijd 5 weken; Specialistische GGZ Den Bosch: aanmeldwachttijd 2 weken, behandelwachttijd 13 weken (peildatum 01-12-2026)",
     "bron": "https://www.novadic-kentron.nl/wachttijden/",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-28",
+    "bron_laatste_poging": "2026-12-28",
+    "bron_fout": null
   },
   {
     "row_id": "215",
@@ -5352,9 +5354,9 @@
     "bron": "https://solutions-center.nl/behandeling/wachttijden/",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-21",
+    "bron_laatste_poging": "2026-12-21",
+    "bron_fout": null
   },
   {
     "row_id": "217",
@@ -5377,9 +5379,9 @@
     "bron": "https://www.villaramadas-ggz.nl/nl/about.html",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-21",
+    "bron_laatste_poging": "2026-12-21",
+    "bron_fout": null
   },
   {
     "row_id": "218",
@@ -5416,16 +5418,16 @@
       "verslaving"
     ],
     "status": "bekend",
-    "weken_sort": 7,
+    "weken_sort": 8,
     "aanmeld_weken": "8",
     "behandel_weken": null,
-    "wachttijd": "Den Bosch: intake 7 weken bij de meeste zorgverzekeraars (CZ, VGZ, Menzis, DSW, Aevitae, overige), bij Achmea 11 weken, ASR 15 weken; start individuele behandeling gemiddeld 10 weken na de intake. Geen intake mogelijk voor ENO en Zorg en Zekerheid (geen contract) (bijgewerkt 22-11-2026)",
+    "wachttijd": "Den Bosch: intake 8 weken bij de meeste zorgverzekeraars (CZ, VGZ, Menzis, DSW, Aevitae, overige), bij Achmea en ASR 13 weken; start groepsgesprekken 1 week, individuele behandeling gemiddeld 9 weken na de intake (bijgewerkt 03-12-2026)",
     "bron": "https://www.trubendorffer.nl/wachttijden/",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-21",
+    "bron_laatste_poging": "2026-12-21",
+    "bron_fout": null
   },
   {
     "row_id": "220",
@@ -5448,9 +5450,9 @@
     "bron": "https://connection-sggz.nl/over-ons/actuele-wachttijden",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-21",
+    "bron_laatste_poging": "2026-12-21",
+    "bron_fout": null
   },
   {
     "row_id": "221",
@@ -5497,13 +5499,13 @@
     "weken_sort": 8,
     "aanmeld_weken": null,
     "behandel_weken": "5-6",
-    "wachttijd": "Na ontvangst verwijzing ca. 4 weken tot telefonisch contact; intake ca. 2-4 weken na het telefoongesprek. Indicatie wachttijden vanaf advies: individuele behandeling 1-2 maanden; motivatiebehandeling 6 weken; dagbehandeling 1-2 maanden; klinische behandeling 6 weken, afhankelijk van zorgverzekering (laatst bijgewerkt 13-10-2026) [weken_sort = verwijzing tot intake, bovengrens ca. 8 weken]",
+    "wachttijd": "Na ontvangst verwijzing ca. 4 weken tot telefonisch contact; intake ca. 2-4 weken na het telefoongesprek. Indicatie wachttijden vanaf advies: individuele behandeling 1-2 maanden; motivatiebehandeling 6 weken; dagbehandeling 4 maanden; klinische behandeling 6 weken, afhankelijk van zorgverzekering (laatst bijgewerkt 07-12-2026) [weken_sort = verwijzing tot intake, bovengrens ca. 8 weken]",
     "bron": "https://point-o.nl/contact/wachttijden-aanmelden-kosten-en-vergoedingen-behandeling/",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-21",
+    "bron_laatste_poging": "2026-12-21",
+    "bron_fout": null
   },
   {
     "row_id": "223",
@@ -5547,9 +5549,9 @@
     "bron": "https://cacnverslavingszorg.nl/over-ons/actuele-wachttijden",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-21",
+    "bron_laatste_poging": "2026-12-21",
+    "bron_fout": null
   },
   {
     "row_id": "225",
@@ -5568,13 +5570,13 @@
     "weken_sort": 1,
     "aanmeld_weken": null,
     "behandel_weken": null,
-    "wachttijd": "Wachttijd tot intake per locatie: Amsterdam 4 weken, Den Haag 3 weken, Rotterdam 2 weken, Zeist 1 week, Digipoli 1 week (Actuele wachttijden). Voor de vestiging Zeist (deze rij): 1 week.",
+    "wachttijd": "Wachttijd tot intake per locatie (peildatum 11 december 2026): Amsterdam 7 weken, Den Haag 6 weken, Rotterdam 1 week, Zeist 1 week, Digipoli 1 week. Voor de vestiging Zeist (deze rij): 1 week.",
     "bron": "https://www.castlecraig.nl/aanmelden/wachttijden",
     "doelgroep": null,
-    "bron_status": "geen_wachttijd_op_pagina",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": "JS-pagina: overzicht 'actuele wachttijden' niet in opgehaalde tekst (ook niet op /aanmelden/wachttijden-per-zorgverzekeraar); huidige waarde niet te verifiëren"
+    "bron_status": "ok",
+    "laatst_gecontroleerd": "2026-12-21",
+    "bron_laatste_poging": "2026-12-21",
+    "bron_fout": null
   },
   {
     "row_id": "226",
@@ -5590,16 +5592,16 @@
       "verslaving"
     ],
     "status": "bekend",
-    "weken_sort": 17,
+    "weken_sort": 18,
     "aanmeld_weken": "10",
     "behandel_weken": null,
-    "wachttijd": "BGGZ intake (gemiddelden): Hoop Online 13 weken, Rotterdam 23 weken, Rotterdam Lombardijen 6 weken, Dordrecht 21 weken, Zeeland 20 weken (bijgewerkt 09-11-2026)",
+    "wachttijd": "BGGZ intake (gemiddelden): Hoop Online 19 weken, Rotterdam 23 weken, Rotterdam Lombardijen 6 weken (alleen postcode 3076), Dordrecht 25 weken, Zeeland 17 weken (bijgewerkt 16-12-2026)",
     "bron": "https://dehoop.org/wachttijden/aanmeldingswachttijden/",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-21",
+    "bron_laatste_poging": "2026-12-21",
+    "bron_fout": null
   },
   {
     "row_id": "227",
@@ -5615,16 +5617,16 @@
       "verslaving"
     ],
     "status": "bekend",
-    "weken_sort": 13,
+    "weken_sort": 16,
     "aanmeld_weken": "10",
     "behandel_weken": null,
-    "wachttijd": "Verslavingszorg 18+: Venray, Venlo, Weert en Roermond alle 13 weken tot intake (bijgewerkt 01-10-2026)",
+    "wachttijd": "Verslavingszorg 18+: Venray, Venlo, Weert en Roermond alle 16 weken tot intake (bijgewerkt 02-12-2026)",
     "bron": "https://www.vvgi.nl/organisatie/wachttijden/",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-21",
+    "bron_laatste_poging": "2026-12-21",
+    "bron_fout": null
   },
   {
     "row_id": "228",
@@ -5647,9 +5649,9 @@
     "bron": "https://www.isa-power.nl/",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-21",
+    "bron_laatste_poging": "2026-12-21",
+    "bron_fout": null
   },
   {
     "row_id": "229",
@@ -5693,9 +5695,9 @@
     "bron": "https://kobussencleveringadietisten.nl/contact/",
     "doelgroep": null,
     "bron_status": "geen_wachttijd_op_pagina",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": "Pagina noemt geen wachttijd/wachtlijst; wel 'u heeft geen verwijzing nodig' en 'U kunt snel terecht en we zijn flexibel in onze spreekuurtijden' - consistent met huidige waarde"
+    "laatst_gecontroleerd": "2026-12-21",
+    "bron_laatste_poging": "2026-12-21",
+    "bron_fout": "pagina gelezen, geen wachttijd/wachtlijst vermeld"
   },
   {
     "row_id": "231",
@@ -5740,8 +5742,8 @@
     "doelgroep": null,
     "bron_status": "onbereikbaar",
     "laatst_gecontroleerd": null,
-    "bron_fout": "robots-blokkade WebFetch; navigatie in browser geweigerd",
-    "bron_laatste_poging": "2026-11-30"
+    "bron_fout": "WebFetch: robots.txt onleesbaar; ingebouwde browser: navigatie mislukt",
+    "bron_laatste_poging": "2026-12-21"
   },
   {
     "row_id": "233",
@@ -5757,16 +5759,16 @@
       "eetproblematiek"
     ],
     "status": "bekend",
-    "weken_sort": 3,
+    "weken_sort": 7,
     "aanmeld_weken": "13",
     "behandel_weken": null,
-    "wachttijd": "Online behandelteam (OBT) centraal: ca. 3 weken. Specialistisch ambulant gebiedsteams Eindhoven-regio: van ca. 20 weken tot langer dan 52 weken, sterk per gebiedsteam (geactualiseerd 08-09-2026)",
+    "wachttijd": "Online behandelteam (OBT) centraal: ca. 7 weken. Specialistisch ambulant gebiedsteams Eindhoven-regio: van ca. 22 weken tot langer dan 52 weken, sterk per gebiedsteam (geactualiseerd 10-12-2026)",
     "bron": "https://www.ggze.nl/zorg-bij-ggze/wachttijden",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-21",
+    "bron_laatste_poging": "2026-12-21",
+    "bron_fout": null
   },
   {
     "row_id": "234",
@@ -5782,16 +5784,16 @@
       "eetproblematiek"
     ],
     "status": "bekend",
-    "weken_sort": 10,
+    "weken_sort": 7,
     "aanmeld_weken": "6-23",
     "behandel_weken": null,
-    "wachttijd": "Altrecht Eetstoornissen (Regio Utrecht Zuidoost, peildatum 01-11-2026): Kliniek volwassenen Unit 2: 10 wk aanmeld, 2 wk behandel | Ambulant volwassenen: 22 wk aanmeld, 7 wk behandel",
+    "wachttijd": "Altrecht Eetstoornissen (Regio Utrecht Zuidoost, peildatum 01-12-2026): Kliniek volwassenen Unit 2: 7 wk aanmeld, 2 wk behandel | Ambulant volwassenen: 30 wk aanmeld, 7 wk behandel",
     "bron": "https://www.altrecht.nl/wachttijden/",
     "doelgroep": "jeugd",
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-21",
+    "bron_laatste_poging": "2026-12-21",
+    "bron_fout": null
   },
   {
     "row_id": "235",
@@ -5807,16 +5809,16 @@
       "eetproblematiek"
     ],
     "status": "bekend",
-    "weken_sort": 15,
+    "weken_sort": 20,
     "aanmeld_weken": "0-9",
     "behandel_weken": null,
-    "wachttijd": "Wachttijd tot intake per locatie (bijgewerkt 14-10-2026): Tilburg 15 weken, digitale behandeling 10 weken, Amsterdam/Bilthoven/Nijmegen 20 weken, Zwolle 24 weken, Den Haag 30 weken, Groningen 32 weken",
+    "wachttijd": "Wachttijd tot intake per locatie (bijgewerkt 01-12-2026): Tilburg 20 weken, digitale behandeling 20 weken, Amsterdam/Bilthoven/Nijmegen/Zwolle 25 weken, Den Haag 30 weken, Groningen 32 weken",
     "bron": "https://www.humanconcern.nl/behandeling/praktische-informatie/wachttijden",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-21",
+    "bron_laatste_poging": "2026-12-21",
+    "bron_fout": null
   },
   {
     "row_id": "236",
@@ -5832,16 +5834,16 @@
       "eetproblematiek"
     ],
     "status": "bekend",
-    "weken_sort": 35,
+    "weken_sort": 30,
     "aanmeld_weken": "24",
     "behandel_weken": null,
-    "wachttijd": "Vught (dichtstbijzijnde locatie): intake 35 weken, behandeling 25 weken (peildatum 1 november 2026)",
+    "wachttijd": "Vught (dichtstbijzijnde locatie): intake 30 weken, behandeling 27 weken (peildatum 1 december 2026)",
     "bron": "https://co-eur.nl/wachttijden/",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-21",
+    "bron_laatste_poging": "2026-12-21",
+    "bron_fout": null
   },
   {
     "row_id": "237",
@@ -5947,10 +5949,10 @@
     "wachttijd": "Reactie doorgaans binnen twee werkdagen, geen wachtlijst vermeld",
     "bron": "https://leonieverhulst.nl/contact/",
     "doelgroep": null,
-    "bron_status": "geen_wachttijd_op_pagina",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": "Pagina noemt geen wachttijd/wachtlijst, alleen reactietermijn; consistent met huidige waarde"
+    "bron_status": "ok",
+    "laatst_gecontroleerd": "2026-12-21",
+    "bron_laatste_poging": "2026-12-21",
+    "bron_fout": null
   },
   {
     "row_id": "242",
@@ -6178,9 +6180,9 @@
     "bron": "https://human-motion.nl/",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-28",
+    "bron_laatste_poging": "2026-12-28",
+    "bron_fout": null
   },
   {
     "row_id": "252",
@@ -6203,9 +6205,9 @@
     "bron": "https://www.psychomotorische-therapie-boxtel.nl/",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-28",
+    "bron_laatste_poging": "2026-12-28",
+    "bron_fout": null
   },
   {
     "row_id": "253",
@@ -6333,9 +6335,9 @@
     "bron": "https://www.raak-haptonomie.nl/",
     "doelgroep": null,
     "bron_status": "geen_wachttijd_op_pagina",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": "Homepage vermeldt geen wachttijd/wachtlijst (meer); huidige 'Geen wachtlijst' niet bevestigd maar ook niet weerlegd - bij twijfel geen wijziging"
+    "laatst_gecontroleerd": "2026-12-21",
+    "bron_laatste_poging": "2026-12-21",
+    "bron_fout": "pagina gelezen, geen wachttijd/wachtlijst vermeld"
   },
   {
     "row_id": "259",
@@ -6351,16 +6353,16 @@
       "complementaire_zorg"
     ],
     "status": "bekend",
-    "weken_sort": 5,
+    "weken_sort": 9,
     "aanmeld_weken": null,
     "behandel_weken": null,
-    "wachttijd": "Wachtlijst (update 13-10-2026), wachttijd ongeveer 4 tot 6 weken voor haptotherapie; eerdere aanmeldstop niet meer vermeld",
+    "wachttijd": "Wachtlijst (update 20-12-2026), wachttijd ongeveer 8 tot 10 weken voor haptotherapie; praktijk gesloten 23-12 t/m 06-01-2027",
     "bron": "https://www.manonvandijk.nu/",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-21",
+    "bron_laatste_poging": "2026-12-21",
+    "bron_fout": null
   },
   {
     "row_id": "260",
@@ -6509,9 +6511,9 @@
     "bron": "https://www.vind-een-therapeut.nl/",
     "doelgroep": null,
     "bron_status": "geen_wachttijd_op_pagina",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": "bron is homepage van vind-een-therapeut.nl (zoekpagina); praktijk en wachtlijstinfo niet op deze pagina"
+    "laatst_gecontroleerd": "2026-12-21",
+    "bron_laatste_poging": "2026-12-21",
+    "bron_fout": "bron is homepage van platform; praktijk niet op pagina vermeld"
   },
   {
     "row_id": "267",
@@ -6534,9 +6536,9 @@
     "bron": "https://www.hypnobalance.nl/",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-21",
+    "bron_laatste_poging": "2026-12-21",
+    "bron_fout": null
   },
   {
     "row_id": "268",
@@ -6559,9 +6561,9 @@
     "bron": "https://www.hypnokracht.nl",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-21",
+    "bron_laatste_poging": "2026-12-21",
+    "bron_fout": null
   },
   {
     "row_id": "269",
@@ -6672,9 +6674,9 @@
     "bron": "https://www.vind-een-therapeut.nl/",
     "doelgroep": null,
     "bron_status": "geen_wachttijd_op_pagina",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": "bron is homepage van vind-een-therapeut.nl (zoekpagina); praktijk/Marjon van Grunsven niet op deze pagina"
+    "laatst_gecontroleerd": "2026-12-21",
+    "bron_laatste_poging": "2026-12-21",
+    "bron_fout": "bron is homepage van vind-een-therapeut.nl (geen therapeutenprofiel); geen wachttijd en praktijk/Marjon van Grunsven niet genoemd"
   },
   {
     "row_id": "274",
@@ -7050,9 +7052,9 @@
     "bron": "https://www.regenboogpsycholoogiris.nl/",
     "doelgroep": null,
     "bron_status": "geen_wachttijd_op_pagina",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": "homepage bevat geen tekst over wachttijd, wachtlijst of reactietijd"
+    "laatst_gecontroleerd": "2026-12-21",
+    "bron_laatste_poging": "2026-12-21",
+    "bron_fout": "homepage (browser) noemt geen wachttijd/wachtlijst meer"
   },
   {
     "row_id": "290",
@@ -7180,9 +7182,9 @@
     "bron": "https://www.iriszorg.nl/informatie-en-advies/praktische-informatie/wachttijden",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-21",
+    "bron_laatste_poging": "2026-12-21",
+    "bron_fout": null
   },
   {
     "row_id": "296",
@@ -7205,9 +7207,9 @@
     "bron": "https://www.beterggz.nl",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-21",
+    "bron_laatste_poging": "2026-12-21",
+    "bron_fout": null
   },
   {
     "row_id": "297",
@@ -7230,9 +7232,9 @@
     "bron": "https://ggzonline.nl/behandeling/wachtijden-vergoeding/",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-21",
+    "bron_laatste_poging": "2026-12-21",
+    "bron_fout": null
   },
   {
     "row_id": "298",
@@ -7255,9 +7257,9 @@
     "bron": "https://www.lmcare.nl/",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-21",
+    "bron_laatste_poging": "2026-12-21",
+    "bron_fout": null
   },
   {
     "row_id": "299",
@@ -7280,9 +7282,9 @@
     "bron": "https://www.viviqggz.nl/over-viviq/wachttijden-viviq/",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-21",
+    "bron_laatste_poging": "2026-12-21",
+    "bron_fout": null
   },
   {
     "row_id": "300",
@@ -7305,9 +7307,9 @@
     "bron": "https://mindlercare.com/nl/wachttijd-psycholoog/",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-21",
+    "bron_laatste_poging": "2026-12-21",
+    "bron_fout": null
   },
   {
     "row_id": "301",
@@ -7324,16 +7326,16 @@
       "online_behandeling"
     ],
     "status": "bekend",
-    "weken_sort": 1,
+    "weken_sort": 3,
     "aanmeld_weken": "10",
     "behandel_weken": null,
-    "wachttijd": "Wachttijd Den Bosch ~1 week (tussen kennismakings- en intakegesprek). Pagina-metadata 26 nov 2026.",
+    "wachttijd": "Wachttijd Den Bosch ~3 weken (tussen kennismakings- en intakegesprek). Pagina-metadata 2 dec 2026.",
     "bron": "https://ipractice.nl/psycholoog/wachttijden/",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-21",
+    "bron_laatste_poging": "2026-12-21",
+    "bron_fout": null
   },
   {
     "row_id": "302",
@@ -7357,9 +7359,9 @@
     "bron": "https://www.deautismespecialist.nl/aanmelden/wachttijden",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-21",
+    "bron_laatste_poging": "2026-12-21",
+    "bron_fout": null
   },
   {
     "row_id": "303",
@@ -7375,16 +7377,16 @@
       "online_behandeling"
     ],
     "status": "bekend",
-    "weken_sort": 21,
+    "weken_sort": 25,
     "aanmeld_weken": "10-12",
     "behandel_weken": null,
-    "wachttijd": "Geen locatie in Den Bosch. Volwassenzorg BGGZ Dordrecht: 21 weken. SGGZ Dordrecht: Algemeen 54 weken, Persoonlijkheidsproblematiek 36 weken, Verslaving 39 weken. Hoop Online (digitale polikliniek): 13 weken. Bijgewerkt 9-11-2026.",
+    "wachttijd": "Geen locatie in Den Bosch. Volwassenzorg BGGZ Dordrecht: 25 weken. SGGZ Dordrecht: Algemeen 59 weken, Persoonlijkheidsproblematiek 41 weken, Verslaving 44 weken. Hoop Online (digitale polikliniek): 19 weken. Bijgewerkt 16-12-2026.",
     "bron": "https://dehoop.org/wachttijden/aanmeldingswachttijden/",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-21",
+    "bron_laatste_poging": "2026-12-21",
+    "bron_fout": null
   },
   {
     "row_id": "304",
@@ -7401,16 +7403,16 @@
       "online_behandeling"
     ],
     "status": "bekend",
-    "weken_sort": 34,
+    "weken_sort": 52,
     "aanmeld_weken": null,
     "behandel_weken": null,
-    "wachttijd": "240 dagen (ca. 34 weken) wachttijd; eenheid op pagina deels onduidelijk ('dagen weken'). Online behandeling. Geen datum van bijwerking op pagina.",
+    "wachttijd": "365 dagen (ca. 52 weken) wachttijd; tekst op pagina deels onduidelijk ('365 dagen weken'). Online behandeling. Geen datum van bijwerking op pagina (gecontroleerd 21-12-2026).",
     "bron": "https://www.ggz-psychologiepraktijk.nl/aanmelden/",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-21",
+    "bron_laatste_poging": "2026-12-21",
+    "bron_fout": null
   },
   {
     "row_id": "305",
@@ -7433,9 +7435,9 @@
     "bron": "https://www.thubble.nl/behandelservice",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-21",
+    "bron_laatste_poging": "2026-12-21",
+    "bron_fout": null
   },
   {
     "row_id": "306",
@@ -7451,16 +7453,16 @@
       "online_behandeling"
     ],
     "status": "bekend",
-    "weken_sort": 6,
+    "weken_sort": 4,
     "aanmeld_weken": "10",
     "behandel_weken": null,
-    "wachttijd": "6 weken (vermelding november 2026). Geen wachttijd tussen intake en start behandeling.",
+    "wachttijd": "4 weken (vermelding december 2026). Geen wachttijd tussen intake en start behandeling.",
     "bron": "https://www.mindsession.nl/",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-21",
+    "bron_laatste_poging": "2026-12-21",
+    "bron_fout": null
   },
   {
     "row_id": "307",
@@ -7480,13 +7482,13 @@
     "weken_sort": 6,
     "aanmeld_weken": "3-12",
     "behandel_weken": null,
-    "wachttijd": "Wachttijden per locatie (bijgewerkt 01-11-2026): aanmeldwachttijd 3-21 weken, behandelwachttijd 7-18 weken, variërend per locatie (geen locatie in regio Den Bosch). Online via Tacton: 6 weken.",
+    "wachttijd": "Wachttijden per locatie (bijgewerkt 01-12-2026): aanmeldwachttijd 4-17 weken, behandelwachttijd 7-13 weken, variërend per locatie (geen locatie in regio Den Bosch). Online via Tacton: 6 weken.",
     "bron": "https://www.tactus.nl/behandeltraject/wachttijden/",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-21",
+    "bron_laatste_poging": "2026-12-21",
+    "bron_fout": null
   },
   {
     "row_id": "308",
@@ -7505,13 +7507,13 @@
     "weken_sort": 2,
     "aanmeld_weken": "2",
     "behandel_weken": null,
-    "wachttijd": "Laatst bijgewerkt 8 oktober 2026. Huidige wachttijd per verzekeraar: overige verzekeraars 0-4 weken; DSW en Menzis 2-3 maanden; CZ aanmeldstop; Zilveren Kruis aanmeldstop.",
+    "wachttijd": "Laatst bijgewerkt 17 december 2026. Wachttijd tot intake per verzekeraar: overige verzekeraars 0-4 weken; Zilveren Kruis 1-2 maanden; DSW 2-3 maanden; ASR 3 maanden; VGZ 3 maanden; CZ 5 maanden; Menzis 5 maanden. Geen aanmeldstops vermeld.",
     "bron": "https://sol-psychotherapie.nl/wachttijden/",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-21",
+    "bron_laatste_poging": "2026-12-21",
+    "bron_fout": null
   },
   {
     "row_id": "309",
@@ -7534,9 +7536,9 @@
     "bron": "https://www.caredate.nl/",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-21",
+    "bron_laatste_poging": "2026-12-21",
+    "bron_fout": null
   },
   {
     "row_id": "310",
@@ -7559,9 +7561,9 @@
     "bron": "https://psycholoognederland.org/",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-21",
+    "bron_laatste_poging": "2026-12-21",
+    "bron_fout": null
   },
   {
     "row_id": "311",
@@ -7584,9 +7586,9 @@
     "bron": "https://www.de-online-psycholoog.nl/zonder-wachtlijst/",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-21",
+    "bron_laatste_poging": "2026-12-21",
+    "bron_fout": null
   },
   {
     "row_id": "312",
@@ -7608,10 +7610,10 @@
     "wachttijd": "Geen wachtlijst - expliciet vermeld op meerdere locatiepagina's (Amsterdam, Utrecht, Nijmegen, Heerlen); homepage zelf toont alleen verouderde contentpagina uit 2018 zonder wachttijdvermelding",
     "bron": "https://www.ohmymood.com/en/amsterdam/",
     "doelgroep": null,
-    "bron_status": "geen_wachttijd_op_pagina",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": "Pagina vermeldt 'Care without a waiting list', maar laatst gewijzigd 2024-10-23 (footer 2024): ouder dan 12 maanden, dus afgewezen; bij twijfel geen wijziging."
+    "bron_status": "ok",
+    "laatst_gecontroleerd": "2026-12-21",
+    "bron_laatste_poging": "2026-12-21",
+    "bron_fout": null
   },
   {
     "row_id": "313",
@@ -7687,9 +7689,9 @@
     "bron": "https://www.nostraforza.com/contact",
     "doelgroep": null,
     "bron_status": "geen_wachttijd_op_pagina",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": "Contactpagina gelezen maar bevat geen info over wachttijd/aanmeldstop (alleen 'Binnen 48 uur ontvang je via de mail een reactie'); bij twijfel huidige aanmeldstop-waarde behouden"
+    "laatst_gecontroleerd": "2026-12-21",
+    "bron_laatste_poging": "2026-12-21",
+    "bron_fout": "contactpagina noemt geen wachttijd/aanmeldstop"
   },
   {
     "row_id": "316",
@@ -7735,9 +7737,9 @@
     "bron": "https://hdi.nl/wachttijden-per-locatie/",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-21",
+    "bron_laatste_poging": "2026-12-21",
+    "bron_fout": null
   },
   {
     "row_id": "318",
@@ -7754,16 +7756,16 @@
       "trauma"
     ],
     "status": "bekend",
-    "weken_sort": 16,
+    "weken_sort": 39,
     "aanmeld_weken": "16",
     "behandel_weken": null,
-    "wachttijd": "Wachttijd tot kennismakingsgesprek: circa 4 maanden (16 weken). Na kennismakingsgesprek: terugkoppeling na 2 weken, daarna direct start behandeling. Basis + SGGZ Zaltbommel. (Bijgewerkt: juni 2026)",
+    "wachttijd": "Totale wachttijd tot kennismakingsgesprek: circa 9 maanden (ca. 39 weken); triage binnen 2 weken na aanmelding; terugkoppelingsgesprek 2 weken na kennismaking. (Laatst bijgewerkt: december 2026)",
     "bron": "https://www.levuraggz.nl/wachttijden",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-21",
+    "bron_laatste_poging": "2026-12-21",
+    "bron_fout": null
   },
   {
     "row_id": "319",
@@ -7811,9 +7813,9 @@
     "bron": "https://www.burojij.nl/wachttijden/",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-21",
+    "bron_laatste_poging": "2026-12-21",
+    "bron_fout": null
   },
   {
     "row_id": "321",
@@ -7836,9 +7838,9 @@
     "bron": "https://psymens.nl/over-ons/wachttijd/",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-21",
+    "bron_laatste_poging": "2026-12-21",
+    "bron_fout": null
   },
   {
     "row_id": "322",
@@ -7883,9 +7885,9 @@
     "bron": "https://care4sureggz.nl/wachttijden/",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-21",
+    "bron_laatste_poging": "2026-12-21",
+    "bron_fout": null
   },
   {
     "row_id": "324",
@@ -7908,8 +7910,8 @@
     "bron": "https://www.deadhdspecialist.nl/about",
     "doelgroep": null,
     "bron_status": "ok",
-    "laatst_gecontroleerd": "2026-11-30",
-    "bron_laatste_poging": "2026-11-30",
-    "bron_fout": ""
+    "laatst_gecontroleerd": "2026-12-21",
+    "bron_laatste_poging": "2026-12-21",
+    "bron_fout": null
   }
 ]
